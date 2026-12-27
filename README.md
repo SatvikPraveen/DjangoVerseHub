@@ -366,3 +366,7 @@ Commit messages follow the `type(scope): summary` style used in the history (`fe
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
